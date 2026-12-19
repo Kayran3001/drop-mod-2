@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "dropcommand",
+  "version": "${version}",
+  "name": "Drop Command",
+  "description": "Ajoute la commande /drop <objet> <quantité> qui fait tomber les objets par terre.",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fr.dropmod.DropMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

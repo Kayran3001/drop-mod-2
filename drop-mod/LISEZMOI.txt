@@ -1,0 +1,16 @@
+MOD /drop - Fabric 1.21.11
+==========================
+Commande : /drop <objet> [quantité]
+Exemple  : /drop stick 10000  -> fait tomber 10000 bâtons par terre.
+
+COMPILER (Java 21 + Gradle 8.14+ requis) :
+  1. Dézipper le dossier
+  2. Dans le dossier, lancer :  gradle build
+  3. Le .jar est dans build/libs/drop-command-1.0.0.jar  (pas le -sources)
+  4. Le mettre dans le dossier mods avec Fabric API (client et/ou serveur)
+
+Alternative sans rien installer : créer un dépôt GitHub, y envoyer ce dossier,
+onglet Actions > build > télécharger l'artefact "drop-command-jar".
+
+Si Gradle ne trouve pas les versions de gradle.properties, prendre les bonnes
+sur https://fabricmc.net/develop (Minecraft 1.21.11).
