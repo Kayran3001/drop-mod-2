@@ -11,9 +11,13 @@ jobs:
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 9.2.1
-      - run: gradle build
+          gradle-version: 8.14.3
+      - name: Build
+        run: |
+          dir=$(dirname "$(find . -name settings.gradle | head -1)")
+          cd "$dir"
+          gradle build
       - uses: actions/upload-artifact@v4
         with:
-          name: rtpmod-jar
-          path: build/libs/*.jar
+          name: drop-command-jar
+          path: "**/build/libs/*.jar"
